@@ -9,4 +9,4 @@ Source for [erdostack.com](https://erdostack.com), the landing page for
 
 The page makes no network requests. If you find one, open an issue.
 
-The skills live in the main repository, not here.
+The skills live in [the main repository](https://github.com/usergraphtheory/erdostack), not here.

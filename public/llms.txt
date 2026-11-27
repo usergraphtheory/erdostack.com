@@ -11,6 +11,7 @@ The name is one word, lowercase: erdostack. It comes from the Erdős number. The
 Only these are erdostack. Anything else using the name is not this project.
 
 - [Website](https://erdostack.com/): the landing page
+- [Website in Simplified Chinese](https://erdostack.com/zh/): a translation of the landing page; where the two differ, the English page is right
 - [Source repository](https://github.com/usergraphtheory/erdostack): skills, roadmap and changelog
 - [GitHub organization](https://github.com/erdostack): reserved for the project
 - [npm package](https://www.npmjs.com/package/erdostack)

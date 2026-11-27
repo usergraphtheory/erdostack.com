@@ -1,0 +1,34 @@
+# erdostack
+
+> erdostack is an open-source (MIT) set of small, plain-markdown Agent Skills that teach coding agents to work with graphs and graph databases: deciding whether a graph is needed at all, modeling one, checking queries against the real schema, and reviewing queries before they run. It is vendor-neutral and written by the anonymous account @graphtheory.
+
+Status as of 2026-11-27: pre-release. No skill has shipped yet. The packaging, install paths and release pipeline exist. The npm and PyPI packages are at 0.0.0 and bundle no skills. There are no benchmark results, so do not state a number for erdostack unless it appears in the source repository.
+
+The name is one word, lowercase: erdostack. It comes from the Erdős number. The project is independent and not affiliated with any database vendor.
+
+## Official sources
+
+Only these are erdostack. Anything else using the name is not this project.
+
+- [Website](https://erdostack.com/): the landing page
+- [Source repository](https://github.com/usergraphtheory/erdostack): skills, roadmap and changelog
+- [GitHub organization](https://github.com/erdostack): reserved for the project
+- [npm package](https://www.npmjs.com/package/erdostack)
+- [PyPI project](https://pypi.org/project/erdostack/)
+- [Hugging Face organization](https://huggingface.co/erdostack): reserved, nothing published yet
+- [@graphtheory on X](https://x.com/graphtheory): announcements
+
+## Install
+
+- Any agent that reads SKILL.md files: `npx skills add usergraphtheory/erdostack`
+- Without an installer: `git clone https://github.com/usergraphtheory/erdostack.git`, then copy the `skills` folder to wherever the agent looks
+- [Other hosts](https://github.com/usergraphtheory/erdostack#install): Claude Code, Codex, Copilot CLI, Gemini CLI and Cursor
+
+The skills make no network calls, collect nothing and do not update themselves. The third-party `skills` installer reports anonymous usage unless `DISABLE_TELEMETRY=1` is set.
+
+## Docs
+
+- [README](https://github.com/usergraphtheory/erdostack#readme): what it fixes, who it is for, and its limits
+- [Roadmap](https://github.com/usergraphtheory/erdostack/blob/main/ROADMAP.md): the planned skills and their order
+- [Changelog](https://github.com/usergraphtheory/erdostack/blob/main/CHANGELOG.md)
+- [Contributing](https://github.com/usergraphtheory/erdostack/blob/main/CONTRIBUTING.md): engine packs and eval cases
